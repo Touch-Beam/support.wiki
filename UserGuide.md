@@ -32,7 +32,7 @@ Touch Beam is currently designed to work with the iOS Simulator only.
    2. Click on the "+ Pick .app to install" button and choose the app (simulator build!) that you want to install
    3. Make sure that "Inject Touch Beam" is checked
    4. Click the "Install" button
-   5. Your should now be installed and launched in the selected simulator
+   5. Your app should now be installed and launched in the selected simulator
 
 Repeat the above steps for every simulator that you want to test with. Once you have installed your app into all simulators that you want to test with, you need to set one (the one with the smallest screen size) into primary mode:
 
